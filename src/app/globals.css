@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-ink: #1E2E2C;
+  --color-sand: #EFEAE1;
+  --color-marigold: #E2A63B;
+  --color-rose: #C97B87;
+  --color-teal: #3F7268;
+  --color-caution: #B65A46;
+
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+body {
+  background: var(--color-sand);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
